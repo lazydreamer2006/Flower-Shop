@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Petal &amp; Stem — Artisanal Flower Shop</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body onload="showWelcomePopup()">
+
+  <!-- Rule (e): Easy-to-see direct link to the original template preview -->
+  <div class="template-credit-bar">
+    Original Template Reference:
+    <a href="https://freewebsitetemplates.com/preview/flowershop/index.html" target="_blank" rel="noopener">
+      https://freewebsitetemplates.com/preview/flowershop/index.html
+    </a>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-flex">
+      <a href="index.html" class="brand-logo">
+        <img src="images/logo-flower.png" alt="Petal & Stem Logo">
+        <span>Petal &amp; Stem</span>
+      </a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="products.html">Bouquets</a></li>
+          <li><a href="blog.html">Care Tips</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container hero-content">
+        <h1>Fresh Seasonal Blooms, Hand-Tied Daily</h1>
+        <p>From vibrant peonies to fragrant eucalyptus arrangements, we craft custom bouquets for every milestone.</p>
+        <a href="products.html" class="btn-primary">Explore Our Bouquets</a>
+      </div>
+    </section>
+
+    <!-- Rule (c): Visible Interactive JS Function Taking User Input (Only on index.html) -->
+    <section class="estimator-section">
+      <div class="container">
+        <div class="estimator-card">
+          <h2>Custom Bouquet Price &amp; Message Generator</h2>
+          <p>Choose your main flower, number of stems, and recipient name to preview your custom order:</p>
+          <form id="bouquetForm" onsubmit="calculateBouquet(event)">
+            <div class="form-row">
+              <label for="recipientName">Recipient Name:</label>
+              <input type="text" id="recipientName" placeholder="e.g., Sakura" required>
+            </div>
+            <div class="form-row">
+              <label for="flowerType">Primary Flower:</label>
+              <select id="flowerType">
+                <option value="4">Garden Roses ($4 / stem)</option>
+                <option value="5">Pink Peonies ($5 / stem)</option>
+                <option value="3">Sunflowers ($3 / stem)</option>
+                <option value="3.5">Tulips ($3.50 / stem)</option>
+              </select>
+            </div>
+            <div class="form-row">
+              <label for="stemCount">Number of Stems (3–50):</label>
+              <input type="number" id="stemCount" min="3" max="50" value="12" required>
+            </div>
+            <button type="submit" class="btn-primary">Calculate Bouquet &amp; Card</button>
+          </form>
+          <div id="estimatorResult" class="estimator-output" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Arrangements -->
+    <section class="featured-section container">
+      <h2>Signature Arrangements</h2>
+      <div class="card-grid">
+        <article class="flower-card">
+          <img src="images/rose-bouquet.jpg" alt="Velvet Blush Rose Bouquet">
+          <h3>Velvet Blush Roses</h3>
+          <p>Twelve long-stemmed Ecuadorian roses paired with baby's breath and satin ribbon.</p>
+        </article>
+        <article class="flower-card">
+          <img src="images/sunflower-mix.jpg" alt="Golden Morning Sunflowers">
+          <h3>Golden Morning Mix</h3>
+          <p>Bright sunflowers accented with chamomile blossoms and fresh ruscus greenery.</p>
+        </article>
+        <article class="flower-card">
+          <img src="images/peony-vase.jpg" alt="Spring Peony Arrangement">
+          <h3>Spring Peony Vase</h3>
+          <p>Lush coral and ivory peonies arranged in a hand-blown glass cylinder vase.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rule (b): Footer with Student ID and Name on ALL pages -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; 2026 Petal &amp; Stem Flower Shop. All Rights Reserved.</p>
+      <p class="student-info">Student ID: <strong>26314011</strong> | Name: <strong>Islam Md Shafiqul</strong></p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
